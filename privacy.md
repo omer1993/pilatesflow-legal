@@ -5,7 +5,7 @@ permalink: /privacy
 
 # Pilates Flow — Privacy Policy
 
-**Effective date:** 8 December 2026
+**Effective date:** 27 December 2026
 
 This policy explains what information the Pilates Flow iOS app ("Pilates Flow", "the app") collects, why, where it is kept, and the choices you have. Pilates Flow is developed and operated by **Omer Shlomo**, an individual developer based in Israel ("I", "me"). I am responsible for your personal data under this policy.
 
@@ -23,6 +23,7 @@ This policy explains what information the Pilates Flow iOS app ("Pilates Flow", 
 - Your email address and, if you choose, your first name, last name and profile photo.
 - If you sign in with Apple or Google, I receive the account identifier and the email and name that provider shares. With Sign in with Apple you can choose to hide your email; I then receive a private relay address.
 - Your password, if you use email sign-in. It is stored only as a secure hash by the authentication service; I can't read it.
+- If you create an account with an email address and a password, the app emails you a link to confirm the address, and another link if you ask to reset your password. These account emails are the only emails the app sends.
 
 **Content you create**
 - Class plans: titles, exercise sequences, reps, timings, spring settings, tags, notes and teaching cues.
@@ -86,6 +87,7 @@ Your data is stored with **Supabase**, which provides the app's database, authen
 - **TelemetryDeck** (TelemetryDeck GmbH, Germany), which receives the usage counts and stores them in the European Union.
 - **Apple**, if you use Sign in with Apple.
 - **Google**, if you use Google sign-in.
+- **Google (Gmail)**, which sends the account emails: the link that confirms a new email account and the link for resetting a password. They are sent from the support address above. Google receives your email address and the content of that email, and may process them outside the European Union.
 - **Your email provider and mine**, when you email support.
 
 These providers process data on my behalf under their own security and privacy terms. I am based in Israel and the servers are in the EU, so if you are elsewhere your data is transferred internationally. I rely on the providers' contractual safeguards for those transfers.
