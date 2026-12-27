@@ -3,17 +3,17 @@ title: Privacy Policy
 permalink: /privacy
 ---
 
-# Pilates Flow — Privacy Policy
+# Pilatist — Privacy Policy
 
 **Effective date:** 27 December 2026
 
-This policy explains what information the Pilates Flow iOS app ("Pilates Flow", "the app") collects, why, where it is kept, and the choices you have. Pilates Flow is developed and operated by **Omer Shlomo**, an individual developer based in Israel ("I", "me"). I am responsible for your personal data under this policy.
+This policy explains what information the Pilatist iOS app ("Pilatist", "the app") collects, why, where it is kept, and the choices you have. The app was called Pilates Flow until 25 December 2026. Pilatist is developed and operated by **Omer Shlomo**, an individual developer based in Israel ("I", "me"). I am responsible for your personal data under this policy.
 
 **Contact:** [support.pilatesflow@gmail.com](mailto:support.pilatesflow@gmail.com)
 
 ## Summary
 
-- Pilates Flow is a tool for Pilates instructors. It stores your account and the teaching content you create so it can sync between your devices.
+- Pilatist is a tool for Pilates instructors. It stores your account and the teaching content you create so it can sync between your devices.
 - I don't sell your data, show ads, or track you across other apps and websites. The app sends me crash reports and anonymous usage counts so I can fix problems and see which features are used. You can turn this off in the app.
 - You can delete your account and its data from inside the app at any time.
 
@@ -81,8 +81,8 @@ The legal bases are performing our agreement with you (providing the app you sig
 
 Your data is stored with **Supabase**, which provides the app's database, authentication and file storage. Supabase hosts the data on Amazon Web Services servers in the **European Union (Ireland)**. Other service providers involved:
 
-- **Backblaze**, which stores encrypted backups of the database in its EU region. The backups are encrypted before they are uploaded, and only I hold the key.
-- **GitHub**, whose servers run the nightly job that makes the backup.
+- **Backblaze**, which stores encrypted backups of the database and of stored photos in its EU region. The backups are encrypted before they are uploaded, and only I hold the key.
+- **The nightly backup** is made on a computer that I own and keep in Israel. It copies the data from the servers in the EU, encrypts the copy, uploads it to Backblaze, and then deletes its own copy. **GitHub** starts this job on schedule; the data does not pass through GitHub's servers.
 - **Sentry** (Functional Software, Inc.), which receives crash and error reports and stores them in the European Union (Germany).
 - **TelemetryDeck** (TelemetryDeck GmbH, Germany), which receives the usage counts and stores them in the European Union.
 - **Apple**, if you use Sign in with Apple.
@@ -90,7 +90,7 @@ Your data is stored with **Supabase**, which provides the app's database, authen
 - **Google (Gmail)**, which sends the account emails: the link that confirms a new email account and the link for resetting a password. They are sent from the support address above. Google receives your email address and the content of that email, and may process them outside the European Union.
 - **Your email provider and mine**, when you email support.
 
-These providers process data on my behalf under their own security and privacy terms. I am based in Israel and the servers are in the EU, so if you are elsewhere your data is transferred internationally. I rely on the providers' contractual safeguards for those transfers.
+These providers process data on my behalf under their own security and privacy terms. I am based in Israel and the servers are in the EU, so if you are elsewhere your data is transferred internationally. The nightly backup passes through my computer in Israel on its way back to the EU. I rely on the providers' contractual safeguards for those transfers.
 
 I don't sell or rent your personal data, and I don't share it with third parties for their own marketing. I may disclose information if required by law or to protect the rights and safety of users.
 
@@ -124,7 +124,7 @@ If I learn of a breach that affects your personal data, I will tell you without 
 
 ## Children
 
-Pilates Flow is intended for professional instructors and is not directed at children. You must be at least 16 to use it. If you believe a child has created an account, contact me and I will delete it.
+Pilatist is intended for professional instructors and is not directed at children. You must be at least 16 to use it. If you believe a child has created an account, contact me and I will delete it.
 
 ## Changes to this policy
 

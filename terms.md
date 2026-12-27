@@ -3,21 +3,24 @@ title: Terms of Use
 permalink: /terms
 ---
 
-# Pilates Flow — Terms of Use
+# Pilatist — Terms of Use
 
-**Effective date:** 5 December 2026
+**Effective date:** 27 December 2026
 
-These terms are an agreement between you and **Omer Shlomo**, an individual developer based in Israel ("I", "me"), who provides the Pilates Flow iOS app ("Pilates Flow", "the app"). By creating an account or using the app, you agree to these terms. If you don't agree, please don't use the app.
+These terms are an agreement between you and **Omer Shlomo**, an individual developer based in Israel ("I", "me"), who provides the Pilatist iOS app ("Pilatist", "the app"), called Pilates Flow until 25 December 2026. By creating an account or using the app, you agree to these terms. If you don't agree, please don't use the app.
 
 **Contact:** [support.pilatesflow@gmail.com](mailto:support.pilatesflow@gmail.com)
 
-## 1. What Pilates Flow is
+## 1. What Pilatist is
 
-Pilates Flow is a planning and teaching tool for Pilates instructors. It helps you build class plans, schedule classes, teach from your phone or tablet, and keep track of studios and earnings. The app is currently free.
+Pilatist is a planning and teaching tool for Pilates instructors. It helps you build class plans, schedule classes, teach from your phone, and keep track of studios and earnings. The app is currently free.
+
+The app is made for qualified Pilates instructors, and for instructors in training who teach under supervision. It is not made for people looking for exercises to do on their own, and it does not teach you how to instruct.
 
 ## 2. Your account
 
 - You must be at least 16 years old and able to enter into this agreement.
+- By using the app you confirm that you are a qualified Pilates instructor, or an instructor in training who teaches under supervision.
 - Keep your sign-in details secure. You are responsible for activity on your account.
 - Give accurate information and keep it up to date.
 - You can delete your account at any time in the app (Profile → Delete Account).
@@ -34,13 +37,13 @@ The app includes an exercise library, images and class templates. They are provi
 
 ## 5. Health and safety
 
-Pilates Flow is a planning aid. It is **not** medical, physiotherapy or professional advice, and it does not know your clients' health, fitness or injuries. You are solely responsible for:
+Pilatist is a planning aid. It is **not** medical, physiotherapy or professional advice, and it does not know your clients' health, fitness or injuries. You are solely responsible for:
 
 - choosing exercises, springs, props and modifications that are safe and suitable for each client;
 - your teaching, your qualifications and your insurance;
 - following the safety guidance for the equipment you use.
 
-Suggestions in the app (for example template plans, plan suggestions and spring settings) may not suit every person or every piece of equipment.
+Suggestions in the app (for example template plans, plan suggestions and spring settings) may not suit every person or every piece of equipment. The exercise library, including its notes on physical load, has not been reviewed by a medical professional; use your own training and judgement to decide what is right for each client.
 
 ## 6. Earnings and business information
 
