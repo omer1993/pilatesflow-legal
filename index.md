@@ -1,10 +1,10 @@
 ---
-title: Pilates Flow — Legal
+title: Pilatist — Legal
 ---
 
-# Pilates Flow
+# Pilatist
 
-Legal information for the Pilates Flow iOS app, a planning and teaching tool for Pilates instructors.
+Legal information for the Pilatist iOS app, a planning and teaching tool for Pilates instructors.
 
 - [Privacy Policy](privacy)
 - [Terms of Use](terms)
